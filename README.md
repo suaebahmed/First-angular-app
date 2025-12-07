@@ -14,7 +14,6 @@ ng g c components/header
 
 ## Questions:
 - What is standalone component, router-outlet, signal
-- Randering component using loop
 - Passing data between components using @Input and @Output
 - Angular lifecycle hooks
 
@@ -25,21 +24,24 @@ ng g c components/header
 ## @Today I will learn about Angular framework and its features:
 
 - Ngrx store for state management
+- Effects for handling side effects
 - Services for business logic and data fetching
-- Pipes for data transformation
-
+- |
+- Pipes for data transformation _ built-in and custom
 - Forms for handling user input
 - Routing for navigation
-
+- |
 - Directives for manipulating the DOM
 - Animations for enhancing user experience
 
 
 #####
-Seletor <---------- Store 
-|                    ^
-|                    |
-|                  Reducer 
-|                    ^
-$                    |
-component -------> Actions <======> effects <======> Service <=====> API calls
+```bash
+Seletor <------ Store 
+|                 ↑
+|                 |
+|               Reducer 
+|                 ↑
+↓                 |
+component ---> Actions <--> effects <--> Service <--> API calls
+```

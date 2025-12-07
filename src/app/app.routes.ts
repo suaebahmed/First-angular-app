@@ -20,6 +20,10 @@ export const routes: Routes = [
         loadComponent: () => import('./components/NgrxDemo').then(m => m.NgrxDemoComponent)
     },
     {
+        path: 'posts',
+        loadComponent: () => import('./components/PostsDemo').then(m => m.PostsDemoComponent)
+    },
+    {
         path: 'loading',
         component: LoadingComponent
     },
